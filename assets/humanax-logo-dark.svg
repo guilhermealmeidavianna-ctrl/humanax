@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 170" role="img" aria-labelledby="t">
+  <title id="t">HumanaX Operational Intelligence</title>
+  <g transform="translate(0 0) scale(.62)">
+    <path d="M20 12 H58 L82 36 C88 42 96 46 108 46 H148 C160 46 168 42 174 36 L198 12 H236 L188 62 C178 72 166 78 150 78 H106 C90 78 78 72 68 62 Z" fill="#0877F9"/>
+    <path d="M28 132 H66 L92 106 C100 98 110 94 122 94 H134 C146 94 156 98 164 106 L190 132 H228 L174 78 C164 68 152 62 136 62 H120 C104 62 92 68 82 78 Z" fill="#FFFFFF"/>
+  </g>
+  <text x="170" y="92" font-family="Inter Tight, Arial, sans-serif" font-size="72" font-weight="500" fill="#FFFFFF">Humana<tspan fill="#0877F9">X</tspan></text>
+  <text x="174" y="128" font-family="JetBrains Mono, monospace" font-size="15" letter-spacing="6" fill="#DDE8F5">OPERATIONAL INTELLIGENCE</text>
+</svg>
